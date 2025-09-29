@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+jarvis-env/
+.venv/
+.virtualenvs/
+
+# API keys and environment variables
+.env
+
+# OS files
+*.log
+.DS_Store
+Thumbs.db
